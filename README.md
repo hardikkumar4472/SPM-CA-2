@@ -1,3 +1,4 @@
+Dev-1 update
 ## Features
 - User account authentication
 - Smart product search
