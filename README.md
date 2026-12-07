@@ -1,3 +1,4 @@
+fixed bug
 Dev-1 update
 ## Features
 - User account authentication
